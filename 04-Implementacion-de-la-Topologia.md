@@ -71,7 +71,8 @@ FreeIPA fue instalado en Rocky Linux 9 con IP fija configurada mediante nmcli:
 - **Gateway:** 10.0.64.1
 - **DNS:** 10.0.64.2 (apunta a sí mismo)
 
-[INSERTAR CAPTURA 3 — FreeIPA configuración IP fija]
+<img width="600" height="400" alt="Captura 3" src="https://github.com/user-attachments/assets/f28ab440-b164-4084-b5a5-7ec43f86b237" />
+
 
 ---
 
@@ -85,7 +86,8 @@ Windows Server 2022 fue configurado como controlador de dominio para
 - **Dominio:** surconnect.local
 - **NetBIOS:** SURCONNECT
 
-[INSERTAR CAPTURA 19 — Windows Server dominio configurado]
+<img width="600" height="400" alt="Captura 19" src="https://github.com/user-attachments/assets/2806d492-054f-469d-b754-327aa1cafed0" />
+
 
 ---
 
@@ -95,11 +97,15 @@ Se validó la conectividad entre los equipos de la red mediante pruebas de ping:
 
 **Desde FreeIPA hacia pfSense y Windows Server:**
 
-[INSERTAR CAPTURA 16 — FreeIPA ping a pfSense y otro equipo]
+
+<img width="600" height="400" alt="Captura 16" src="https://github.com/user-attachments/assets/1d4a6782-f165-4da4-bcf0-f16bee87588b" />
+
 
 **Desde Windows Server hacia pfSense y otros equipos:**
 
-[INSERTAR CAPTURA 23 — Windows Server ping a pfSense y red]
+
+<img width="600" height="400" alt="Captura 23" src="https://github.com/user-attachments/assets/b7c8fde2-9c4c-44b4-9827-9d9106a9bf20" />
+
 
 ---
 
