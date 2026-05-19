@@ -116,14 +116,16 @@ La política "Impedir el acceso al símbolo del sistema" fue habilitada
 en la GPO vinculada al dominio surconnect.local. Esta política impide 
 que el usuario trabajador ejecute CMD o archivos .bat/.cmd.
 
-[INSERTAR CAPTURA 17 — GPO CMD habilitada en editor]
+<img width="600" height="400" alt="Captura 17" src="https://github.com/user-attachments/assets/611ec09c-72ee-48ee-9d3b-ebab761d9e8b" />
+
 
 **GPO Bloquear Panel de Control — usuario trabajador:**
 La política "Prohibir el acceso a Configuración de PC y Panel de 
 control" fue habilitada, bloqueando el acceso a Control.exe y 
 SystemSettings.exe para el usuario trabajador.
 
-[INSERTAR CAPTURA 18 — GPO Panel Control habilitada en editor]
+<img width="600" height="400" alt="Captura 18" src="https://github.com/user-attachments/assets/46fe023e-284e-42d2-8522-921a38250d68" />
+
 
 ### Políticas pendientes de validación
 Debido a los problemas de conectividad durante la integración final, 
@@ -144,7 +146,7 @@ habilitado y el dominio des.net resuelto por FreeIPA DNS.
 Las reglas de pfSense permiten el tráfico HTTPS desde la LAN 
 hacia la DMZ correctamente.
 
-> ⚠️ **Nota:** No se logró capturar el acceso al portal desde 
+> **Nota:** No se logró capturar el acceso al portal desde 
 > un cliente LAN debido a los problemas de conectividad entre VMs 
 > en distintos PCs. El servidor fue validado localmente.
 
@@ -153,7 +155,8 @@ hacia la DMZ correctamente.
 - DMZ → LAN: **bloqueado** por reglas pfSense ✅
 - WAN → DMZ HTTPS: **permitido** por reglas pfSense ✅
 
-[INSERTAR CAPTURA 20 — Reglas DMZ evidenciando control de acceso]
+<img width="600" height="400" alt="Captura 20" src="https://github.com/user-attachments/assets/8595c0d9-ca45-4f97-b517-1693d70fe1de" />
+
 
 ---
 
