@@ -128,6 +128,9 @@ pudo poner en contacto con él."*
 
 <img width="600" height="400" alt="Captura 5" src="https://github.com/user-attachments/assets/fac8c5e1-8e69-4728-b666-a9a8e4f432cb" />
 
+<img width="600" height="400" alt="Error Wha" src="https://github.com/user-attachments/assets/c2ed2d67-5f3e-40ed-a3c3-17a70e6f4a35" />
+
+
 
 ### Causa identificada
 El PC Trabajador tenía configurado un servidor DNS incorrecto. 
