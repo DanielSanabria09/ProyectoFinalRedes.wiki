@@ -38,18 +38,18 @@ estos problemas mediante una infraestructura de red segmentada, segura y escalab
 | # | Sección |
 |---|---|
 | 1 | [Propuesta de Arquitectura](./0.2-Propuesta-de-Arquitectura) |
-| 2 | [Esquema de Direccionamiento IP](./Esquema-de-Direccionamiento-IP) |
-| 3 | [Implementación de la Topología](./Implementacion-de-la-Topologia) |
-| 4 | [Control de Acceso y Firewall](./Control-de-Acceso-y-Firewall) |
-| 5 | [Autenticación Centralizada y GPOs](./Autenticacion-Centralizada-y-GPOs) |
-| 6 | [Servidor Web DMZ](./Servidor-Web-DMZ) |
-| 7 | [Distribución de Software](./Distribucion-de-Software) |
-| 8 | [Resultados y Análisis](./Resultados-y-Analisis) |
-| 9 | [Retos y Soluciones](./Retos-y-Soluciones) |
-| 10 | [Plan Original y Trabajo Futuro](./Plan-Original-y-Trabajo-Futuro) |
-| 11 | [Conclusiones y Referencias](./Conclusiones-y-Referencias) |
-| 12 | [Contribuciones del Equipo](./Contribuciones-del-Equipo) |
-| 13 | [Uso de Inteligencia Artificial](./Uso-de-Inteligencia-Artificial) |
+| 2 | [Esquema de Direccionamiento IP](./0.3-Esquema-de-Direccionamiento-IP) |
+| 3 | [Implementación de la Topología](./0.4-Implementacion-de-la-Topologia) |
+| 4 | [Control de Acceso y Firewall](./0.5-Control-de-Acceso-y-Firewall) |
+| 5 | [Autenticación Centralizada y GPOs](./0.6-Autenticacion-Centralizada-y-GPOs) |
+| 6 | [Servidor Web DMZ](./0.7-Servidor-Web-DMZ) |
+| 7 | [Distribución de Software](./0.8-Distribucion-de-Software) |
+| 8 | [Resultados y Análisis](./0.9-Resultados-y-Analisis) |
+| 9 | [Retos y Soluciones](./10-Retos-y-Soluciones) |
+| 10 | [Plan Original y Trabajo Futuro](./11-Plan-Original-y-Trabajo-Futuro) |
+| 11 | [Conclusiones y Referencias](./12-Conclusiones-y-Referencias) |
+| 12 | [Contribuciones del Equipo](./13-Contribuciones-del-Equipo) |
+| 13 | [Uso de Inteligencia Artificial](./14-Uso-de-Inteligencia-Artificial) |
 
 ---
 
