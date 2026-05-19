@@ -53,9 +53,9 @@ por el enunciado:
 
 Se crearon dos grupos para aplicar políticas diferenciadas por rol:
 
-<img width="400" height="200" alt="Captura 8" src="https://github.com/user-attachments/assets/c9ed22b6-8da8-4618-8725-23cd3de140de" />
+<img width="500" height="300" alt="Captura 8" src="https://github.com/user-attachments/assets/c9ed22b6-8da8-4618-8725-23cd3de140de" />
 
-<img width="400" height="200" alt="Captura 9" src="https://github.com/user-attachments/assets/a3496098-d4e5-44c5-bc0b-8f7ee2bc31a0" />
+<img width="500" height="300" alt="Captura 9" src="https://github.com/user-attachments/assets/a3496098-d4e5-44c5-bc0b-8f7ee2bc31a0" />
 
 
 Los usuarios fueron asignados a sus grupos correspondientes:
