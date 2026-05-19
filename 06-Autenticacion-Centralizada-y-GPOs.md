@@ -120,27 +120,36 @@ roles definidos en FreeIPA:
 
 Se creó y vinculó al dominio la GPO "Bloquear CMD" mediante PowerShell:
 
-[INSERTAR CAPTURA 10 — GPO Bloquear CMD creada y vinculada]
+
+<img width="600" height="400" alt="Captura 10" src="https://github.com/user-attachments/assets/8123e193-f3a8-44b9-99f9-1c334815a86d" />
+
 
 La regla fue configurada habilitando la política 
 "Impedir el acceso al símbolo del sistema":
 
-[INSERTAR CAPTURA 12 — Regla DisableCMD configurada]
 
-[INSERTAR CAPTURA 17 — GPO CMD política habilitada en editor]
+<img width="600" height="400" alt="Captura 12" src="https://github.com/user-attachments/assets/3d4420ad-d7e5-4d6d-aeec-f86034fede82" />
+
+<img width="600" height="400" alt="Captura 17" src="https://github.com/user-attachments/assets/0aa36532-a1bd-453f-8838-a92f89fbb992" />
+
 
 ### 3.3 GPO — Bloquear Panel de Control
 
 Se creó y vinculó al dominio la GPO "Bloquear Panel Control":
 
-[INSERTAR CAPTURA 11 — GPO Bloquear Panel Control creada y vinculada]
+
+<img width="600" height="400" alt="Captura 11" src="https://github.com/user-attachments/assets/43a314be-a570-4e23-992e-5b6abe8f3468" />
+
 
 La regla fue configurada habilitando la política 
 "Prohibir el acceso a Configuración de PC y Panel de control":
 
-[INSERTAR CAPTURA 13 — Regla NoControlPanel configurada]
 
-[INSERTAR CAPTURA 18 — GPO Panel Control política habilitada en editor]
+<img width="600" height="400" alt="Captura 13" src="https://github.com/user-attachments/assets/3996e8f1-375a-4c8b-8cdb-966313231d94" />
+
+
+<img width="600" height="400" alt="Captura 18" src="https://github.com/user-attachments/assets/ed16ca5f-ee56-4a2e-affb-ff1e632cf1fd" />
+
 
 ---
 
