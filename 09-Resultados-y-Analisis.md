@@ -74,27 +74,36 @@ y verificadas.
 FreeIPA fue instalado exitosamente en Rocky Linux 9, con usuarios, 
 grupos, política de contraseñas y zona DNS configurados.
 
-[INSERTAR CAPTURA 4 — Instalación exitosa]
-[INSERTAR CAPTURA 6 — Usuario trabajador]
-[INSERTAR CAPTURA 7 — Usuario admin.soporte]
-[INSERTAR CAPTURA 14 — Política contraseñas + DNS]
-[INSERTAR CAPTURA 15 — Grupos y miembros]
+<img width="600" height="400" alt="Captura 4" src="https://github.com/user-attachments/assets/809c2107-338a-4aed-9569-d3fd69b36ae1" />
+
+<img width="600" height="400" alt="Captura 6" src="https://github.com/user-attachments/assets/1618fef3-2a32-4db9-99db-7a2f732b0253" />
+
+<img width="600" height="400" alt="Captura 7" src="https://github.com/user-attachments/assets/f7c85da4-31e4-47c8-b2ec-da475f1f8d40" />
+
+<img width="600" height="400" alt="Captura 14" src="https://github.com/user-attachments/assets/b8e9d343-e139-4e60-bb83-8994ff0d24de" />
+
+<img width="600" height="400" alt="Captura 15" src="https://github.com/user-attachments/assets/de202f72-26c3-438b-8e5e-37ccc0918345" />
+
 
 ### Windows Server AD y GPOs
 Windows Server fue configurado como controlador de dominio con 
 las GPOs de bloqueo de CMD y Panel de Control implementadas 
 y habilitadas.
 
-[INSERTAR CAPTURA 19 — Dominio configurado]
-[INSERTAR CAPTURA 17 — GPO CMD habilitada]
-[INSERTAR CAPTURA 18 — GPO Panel Control habilitada]
+<img width="600" height="400" alt="Captura 19" src="https://github.com/user-attachments/assets/647ad7b9-45d2-490d-ad19-ff9084eb6230" />
+
+<img width="600" height="400" alt="Captura 17" src="https://github.com/user-attachments/assets/cb99a728-61de-4cb0-b619-117e934a7931" />
+
+<img width="600" height="400" alt="Captura 18" src="https://github.com/user-attachments/assets/c17a81af-cbc0-4f5a-a92e-402ba65a8e1f" />
 
 ### Conectividad
 Se validó la conectividad entre los equipos de la red mediante 
 pruebas de ping exitosas.
 
-[INSERTAR CAPTURA 16 — FreeIPA ping]
-[INSERTAR CAPTURA 23 — Windows Server ping]
+<img width="600" height="400" alt="Captura 16" src="https://github.com/user-attachments/assets/8052cb1c-b979-4344-8fa4-c95731b4ba26" />
+
+<img width="600" height="400" alt="Captura 23" src="https://github.com/user-attachments/assets/edc83073-efa8-40a3-a8a5-5ca96dddd822" />
+
 
 ---
 
