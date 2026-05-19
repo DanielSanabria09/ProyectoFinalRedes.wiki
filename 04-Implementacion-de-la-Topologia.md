@@ -58,7 +58,7 @@ pfSense fue configurado con 4 interfaces de red, una por cada zona:
 - **em2 → DMZ (opt1):** 10.0.64.17/29
 - **em3 → INTERNA (opt2):** 10.0.64.1/28
 
-<img width="500" height="300" alt="Captura 1" src="https://github.com/user-attachments/assets/cc876c08-dbe4-4569-9315-ead5486007c6" />
+<img width="600" height="400" alt="Captura 1" src="https://github.com/user-attachments/assets/cc876c08-dbe4-4569-9315-ead5486007c6" />
 
 
 ---
