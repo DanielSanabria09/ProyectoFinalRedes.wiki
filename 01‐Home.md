@@ -37,14 +37,14 @@ estos problemas mediante una infraestructura de red segmentada, segura y escalab
 
 | # | Sección |
 |---|---|
-| 1 | [Propuesta de Arquitectura](./0.2-Propuesta-de-Arquitectura) |
-| 2 | [Esquema de Direccionamiento IP](./0.3-Esquema-de-Direccionamiento-IP) |
-| 3 | [Implementación de la Topología](./0.4-Implementacion-de-la-Topologia) |
-| 4 | [Control de Acceso y Firewall](./0.5-Control-de-Acceso-y-Firewall) |
-| 5 | [Autenticación Centralizada y GPOs](./0.6-Autenticacion-Centralizada-y-GPOs) |
-| 6 | [Servidor Web DMZ](./0.7-Servidor-Web-DMZ) |
-| 7 | [Distribución de Software](./0.8-Distribucion-de-Software) |
-| 8 | [Resultados y Análisis](./0.9-Resultados-y-Analisis) |
+| 1 | [Propuesta de Arquitectura](./02-Propuesta-de-Arquitectura) |
+| 2 | [Esquema de Direccionamiento IP](./03-Esquema-de-Direccionamiento-IP) |
+| 3 | [Implementación de la Topología](./04-Implementacion-de-la-Topologia) |
+| 4 | [Control de Acceso y Firewall](./05-Control-de-Acceso-y-Firewall) |
+| 5 | [Autenticación Centralizada y GPOs](./06-Autenticacion-Centralizada-y-GPOs) |
+| 6 | [Servidor Web DMZ](./07-Servidor-Web-DMZ) |
+| 7 | [Distribución de Software](./08-Distribucion-de-Software) |
+| 8 | [Resultados y Análisis](./09-Resultados-y-Analisis) |
 | 9 | [Retos y Soluciones](./10-Retos-y-Soluciones) |
 | 10 | [Plan Original y Trabajo Futuro](./11-Plan-Original-y-Trabajo-Futuro) |
 | 11 | [Conclusiones y Referencias](./12-Conclusiones-y-Referencias) |
