@@ -37,7 +37,7 @@ estos problemas mediante una infraestructura de red segmentada, segura y escalab
 
 | # | Sección |
 |---|---|
-| 1 | [Propuesta de Arquitectura](./Propuesta-de-Arquitectura) |
+| 1 | [Propuesta de Arquitectura](./0.2-Propuesta-de-Arquitectura) |
 | 2 | [Esquema de Direccionamiento IP](./Esquema-de-Direccionamiento-IP) |
 | 3 | [Implementación de la Topología](./Implementacion-de-la-Topologia) |
 | 4 | [Control de Acceso y Firewall](./Control-de-Acceso-y-Firewall) |
