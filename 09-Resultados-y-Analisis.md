@@ -61,10 +61,14 @@ respectivas IPs según el esquema de direccionamiento. Las reglas
 de firewall para las zonas WAN, LAN y DMZ fueron implementadas 
 y verificadas.
 
-[INSERTAR CAPTURA 1 — pfSense interfaces]
-[INSERTAR CAPTURA 20 — Reglas DMZ]
-[INSERTAR CAPTURA 21 — Reglas LAN]
-[INSERTAR CAPTURA 22 — Reglas WAN]
+<img width="600" height="400" alt="Captura 1" src="https://github.com/user-attachments/assets/52593614-0bcb-4733-948c-97eaa70c86e4" />
+
+<img width="600" height="400" alt="Captura 20" src="https://github.com/user-attachments/assets/2574027b-8810-4ced-ac47-bd24e427f844" />
+
+<img width="600" height="400" alt="Captura 21" src="https://github.com/user-attachments/assets/d9d253c9-8d98-4f71-83c5-e067dfd772bd" />
+
+<img width="600" height="400" alt="Captura 22" src="https://github.com/user-attachments/assets/34254c61-e006-4631-a903-e376bde81269" />
+
 
 ### FreeIPA
 FreeIPA fue instalado exitosamente en Rocky Linux 9, con usuarios, 
