@@ -74,10 +74,10 @@ un error de acceso denegado.
 | Carpeta SoftwareRepo creada | ✅ Implementado |
 | Recurso compartido SMB configurado | ✅ Implementado |
 | Acceso restringido a soporte-tecnico | ✅ Implementado |
-| Validación acceso admin.soporte | ⚠️ Pendiente de captura |
-| Validación acceso denegado trabajador | ⚠️ Pendiente de captura |
+| Validación acceso admin.soporte | ⚠️ Pendiente |
+| Validación acceso denegado trabajador | ⚠️ Pendiente |
 
-> ⚠️ **Nota:** La validación del acceso diferenciado al repositorio 
+> **Nota:** La validación del acceso diferenciado al repositorio 
 > no pudo ser capturada debido a los problemas de conectividad entre 
 > el PC cliente y el Windows Server durante la integración final 
 > del proyecto. La configuración fue realizada y verificada localmente 
