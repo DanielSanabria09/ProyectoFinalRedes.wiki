@@ -86,7 +86,7 @@ Windows Server 2022 fue configurado como controlador de dominio para
 - **Dominio:** surconnect.local
 - **NetBIOS:** SURCONNECT
 
-<img width="600" height="400" alt="Captura 19" src="https://github.com/user-attachments/assets/2806d492-054f-469d-b754-327aa1cafed0" />
+<img width="800" height="500" alt="Captura 19" src="https://github.com/user-attachments/assets/2806d492-054f-469d-b754-327aa1cafed0" />
 
 
 ---
@@ -104,7 +104,7 @@ Se validó la conectividad entre los equipos de la red mediante pruebas de ping:
 **Desde Windows Server hacia pfSense y otros equipos:**
 
 
-<img width="600" height="400" alt="Captura 23" src="https://github.com/user-attachments/assets/b7c8fde2-9c4c-44b4-9827-9d9106a9bf20" />
+<img width="800" height="500" alt="Captura 23" src="https://github.com/user-attachments/assets/b7c8fde2-9c4c-44b4-9827-9d9106a9bf20" />
 
 
 ---
