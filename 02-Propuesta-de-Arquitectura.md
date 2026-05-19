@@ -6,7 +6,7 @@ La arquitectura propuesta segmenta la red empresarial de SurConnect IT Solutions
 en tres zonas de seguridad diferenciadas, interconectadas y controladas por pfSense 
 como dispositivo central de control de acceso.
 
-![TOPOLOGIA]("C:\Users\Daniel Sanabria\Downloads\Topologia.png")
+<img width="902" height="808" alt="Topologia" src="https://github.com/user-attachments/assets/1e6d08ad-0468-45b5-83ba-9857c4b5f357" />
 
 ---
 
