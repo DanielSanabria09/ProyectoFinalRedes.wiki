@@ -60,13 +60,16 @@ Se crearon dos grupos para aplicar políticas diferenciadas por rol:
 
 Los usuarios fueron asignados a sus grupos correspondientes:
 
-[INSERTAR CAPTURA 15 — Grupos y miembro trabajador]
+
+<img width="600" height="400" alt="Captura 15" src="https://github.com/user-attachments/assets/5c6d045b-2c53-4641-9e24-cd3e7a9077c2" />
+
 
 ### 2.4 Política de Contraseñas
 
 Se configuró la política global de contraseñas en FreeIPA:
 
-[INSERTAR CAPTURA 14 — Política de contraseñas + DNS]
+<img width="600" height="400" alt="Captura 14" src="https://github.com/user-attachments/assets/444a04e8-1855-4b6b-89cd-1f1b815ad55f" />
+
 
 | Parámetro | Valor configurado | Valor requerido (R5) |
 |---|---|---|
@@ -76,7 +79,7 @@ Se configuró la política global de contraseñas en FreeIPA:
 | Duración de bloqueo | 600 segundos | — |
 | Vida máxima | 90 días | — |
 
-> ⚠️ **Nota:** Durante la implementación se configuró una longitud mínima 
+>  **Nota:** Durante la implementación se configuró una longitud mínima 
 > de 8 caracteres en lugar de los 10 requeridos por R5, y el máximo de 
 > fallas se dejó en 5 en lugar de 3. Esto se debió a un error de 
 > configuración identificado durante las pruebas. El comando correcto 
@@ -103,12 +106,15 @@ incluyendo la zona del portal corporativo:
 Windows Server 2022 fue configurado como controlador de dominio 
 para **surconnect.local**:
 
-[INSERTAR CAPTURA 19 — Windows Server dominio configurado]
+
+<img width="600" height="400" alt="Captura 19" src="https://github.com/user-attachments/assets/97bf07c3-dfa7-4243-8767-903d51485758" />
+
 
 Los usuarios del dominio Windows fueron creados con los mismos 
 roles definidos en FreeIPA:
 
-[INSERTAR CAPTURA 2 — Windows AD usuarios creados]
+<img width="515" height="190" alt="Captura 2" src="https://github.com/user-attachments/assets/328a2d5b-7ec6-45c9-b09f-51525485e03b" />
+
 
 ### 3.2 GPO — Bloquear CMD
 
